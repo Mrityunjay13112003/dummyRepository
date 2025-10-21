@@ -1,0 +1,61 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.card
+{
+    display: flex;
+    background-color: rgb(40, 37, 37);
+    border: 1px solid rgb(40, 37, 37);
+    border-radius: 15px;
+    height: 200px;
+    width: 1450px;
+    margin: 50px 20px 50px 30px;
+}
+.part
+{
+    height: 160px;
+    margin: 20px 1px 20px 20px;
+    border-radius: 10px;
+}
+.img
+{
+    width: 300px;
+    position: relative;
+}
+.details
+{
+    width: 1250px;
+}
+.img img
+{
+    height: 100%;
+    width: 100%;
+    object-fit: fill;
+    border-radius: 10px;
+}
+.title
+{
+    color: white;
+    font-size: 31px;
+    margin: 0px 0px 20px 0px;
+}
+.info
+{
+    color: darkgray;
+    font-size: 25px;
+}
+.duration
+{
+    height: 26px;
+    width: 54px;
+    padding: 4px 0px 0px 3px;
+    border-radius: 5px;
+    background-color: rgba(48, 40, 40, 0.918);
+    color: white;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 22px;
+}
